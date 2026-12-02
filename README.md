@@ -5,7 +5,7 @@
 ---
 
 ### 🚀 Quick Summary
-Accelerated M.S. Computer Science student (graduating Dec 2026) focused on ADAS and autonomous vehicle systems, controls, AI/ML, and safety-critical software. Former ADAS Software Engineer Intern at General Motors and current CAV Lead on UA's EcoCAR team, where I take autonomy features from controller design through HIL/VIL and on-vehicle validation. Co-author of three IEEE ITEC+EATS 2026 papers on MPC, lane centering, and reinforcement learning for autonomous driving.
+Incoming Systems Engineer at Motional (Boston, starting January 2027) and Accelerated M.S. Computer Science student (graduating Dec 2026) focused on ADAS and autonomous vehicle systems, controls, AI/ML, and safety-critical software. Former ADAS Software Engineer Intern at General Motors and current CAV Lead on UA's EcoCAR team, where I take autonomy features from controller design through HIL/VIL and on-vehicle validation. Co-author of three IEEE ITEC+EATS 2026 papers on MPC, lane centering, and reinforcement learning for autonomous driving.
 
 ---
 
@@ -14,7 +14,7 @@ Accelerated M.S. Computer Science student (graduating Dec 2026) focused on ADAS 
 - **V2X:** Configuring Cohda radios for RSU/BSM data exchange.
 - **HIL/VIL validation:** Bringing up and validating the autonomy stack on dSPACE AUTERA.
 - **Team documentation:** Writing technical documentation for the path planning, sensor fusion, controls, simulation, V2X, computer vision, and VLA workstreams.
-- **Next step:** Wrapping up my M.S. and starting full-time in ADAS / autonomy / robotics in January 2027.
+- **Next step:** Wrapping up my M.S. in December 2026 and joining Motional as a Systems Engineer in Boston in January 2027.
 
 ---
 
@@ -54,7 +54,6 @@ Accelerated M.S. Computer Science student (graduating Dec 2026) focused on ADAS 
 
 ---
 
-### 📌 What I'm Looking For
-- Full-time roles starting **January 2027** in ADAS, autonomous vehicles, robotics, or controls — integration, validation, embedded, perception, or controls software.
-- Open to the US (Bay Area, San Diego, Long Beach, Boston, NYC) and Europe (Berlin, Munich, Vienna, Zurich, Warsaw, Krakow, Madrid, Barcelona).
-- US & Polish (EU) citizen — no sponsorship needed in either. Native English and Polish.
+### 📌 What's Next
+- Joining **Motional** as a **Systems Engineer** at the Boston Seaport office in **January 2027**.
+- Native English and Polish speaker.
