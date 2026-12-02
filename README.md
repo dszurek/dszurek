@@ -59,7 +59,7 @@ More write-ups and demos are in the Projects section of [my website](https://www
 ---
 
 ### 🎓 Education
-- **M.S., Computer Science** (Accelerated), The University of Alabama, Honors College · Dec 2026 · focus: autonomous systems, AI/ML, reinforcement learning
-- **B.S., Computer Science**, minor in Mathematics, The University of Alabama, Honors College · May 2026
+- **M.S., Computer Science** (Accelerated), The University of Alabama, Honors College · Dec 2026 · GPA 3.67 · focus: autonomous systems, AI/ML, reinforcement learning
+- **B.S., Computer Science**, minor in Mathematics, The University of Alabama, Honors College · May 2026 · GPA 3.87
 
 Native English and Polish speaker.
