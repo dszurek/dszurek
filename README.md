@@ -2,7 +2,7 @@
 
 **Incoming Systems Engineer at Motional** · ADAS & autonomous vehicle engineer · M.S. Computer Science, The University of Alabama (Dec 2026)
 
-[Website](https://www.danielszurek.com) • [LinkedIn](https://www.linkedin.com/in/danielszurek) • [Email](mailto:djszurek@crimson.ua.edu)
+[Website](https://www.danielszurek.com) • [LinkedIn](https://www.linkedin.com/in/danielszurek) • [Email](mailto:hello@danielszurek.com)
 
 I build and validate safety-critical autonomy software, from controller design and sensor fusion through HIL/VIL and on-vehicle testing. In January 2027 I'm joining Motional's Boston Seaport office as a Systems Engineer.
 
